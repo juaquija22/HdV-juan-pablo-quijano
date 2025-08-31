@@ -1,0 +1,120 @@
+/* ================================
+   Importar fuentes desde Google Fonts
+   ================================ */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400&display=swap');
+
+/* ================================
+   Configuración general de la página
+   ================================ */
+body {
+  font-family: 'Roboto', sans-serif; /* Fuente principal para texto */
+  line-height: 1.8;                  /* Espaciado entre líneas (mejora legibilidad) */
+  color: #111;                       /* Color de texto */
+  background-color: #ccf7fa88;         /* Fondo gris muy claro */
+}
+
+/* ================================
+   Estilos para los títulos (h1, h2, h3, h4, h5)
+   ================================ */
+h1, h2, h3, h4, h5 {
+  font-family: 'Montserrat', sans-serif; /* Fuente secundaria para títulos */
+  font-weight: 700;                      /* Grosor negrita */
+  color: #000000;                        /* Texto blanco */
+  text-align: center;                    /* Centrar títulos */
+  text-shadow: 1px 1px 2px #0088ff;         /* Pequeño borde negro con sombra */
+}
+
+/* ================================
+   Contenedor principal dividido en 3 columnas
+   ================================ */
+.contenedor {
+  display: grid;                          /* Usa grid para distribuir columnas */
+  grid-template-columns: 1fr 2fr 1fr;     /* Columna izquierda (pequeña), centro (grande), derecha (pequeña) */
+  gap: 20px;                              /* Espacio entre columnas */
+  padding: 20px;                          /* Espacio interior */
+}
+
+/* ================================
+   Estilo de las columnas
+   ================================ */
+.col {
+  background: #ffffff;                    /* Fondo gris suave */
+  padding: 15px;                          /* Espaciado interno */
+  border-radius: 10px;                    /* Bordes redondeados */
+}
+
+/* ================================
+   Foto circular
+   ================================ */
+.circular {
+  width: 350px;                           /* Ancho fijo */
+  height: 350px;                          /* Alto fijo */
+  border-radius: 50%;                     /* Hace la imagen redonda */
+  object-fit: cover;                      /* Ajusta imagen sin deformarla */
+  border: 4px solid #000;                 /* Borde negro alrededor */
+  display: block;                         /* Se comporta como bloque */
+  margin: 0 auto 10px;                    /* Centrada horizontalmente y con espacio abajo */
+}
+
+/* ================================
+   Tarjetas de recuerdos o secciones
+   ================================ */
+.card {
+  background: #c9e8ff;                    /* Azul claro */
+  padding: 12px;                          /* Espaciado interno */
+  margin: 12px 0;                         /* Espaciado externo */
+  border-radius: 8px;                     /* Bordes redondeados */
+  transition: 0.3s;                       /* Suaviza animaciones al hacer hover */
+}
+
+.card:hover {
+  transform: scale(1.1);                 /* Aumenta tamaño ligeramente */
+  background: #a6d8ff;                    /* Cambia color al pasar el mouse */
+}
+
+/* ================================
+   Video de presentación
+   ================================ */
+.video-presentacion {
+  width: 50%;                            /* Se adapta al ancho del contenedor */
+  max-width: 650px;                       /* Tamaño máximo en pantallas grandes */
+  display: block;                         /* Evita comportamientos raros */
+  margin: 0 auto;                         /* Centrado en la columna */
+  border-radius: 10px;                    /* Bordes redondeados */
+}
+
+/* ================================
+   Íconos de redes sociales
+   ================================ */
+.social-icons {
+  display: flex;                          /* Coloca íconos en fila */
+  gap: 12px;                              /* Espacio entre íconos */
+  justify-content: center;                /* Centrado horizontal */
+  margin-top: 15px;                 /* Separación superior */
+  
+}
+
+.social-icons img {
+  width: 35px;                            /* Tamaño de íconos */
+  height: 35px;
+  border-radius: 50%;                     /* Forma circular */
+  transition: 0.2s;                       /* Animación suave */
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);                  /* Efecto zoom */
+  filter: brightness(1.2);                /* Aumenta brillo */
+}
+
+/* ================================
+   Adaptación para pantallas pequeñas (Responsive)
+   ================================ */
+@media (max-width: 900px) {
+  .contenedor {
+    grid-template-columns: 1fr;           /* Cambia a 1 sola columna */
+  }
+  
+  .video-presentacion {
+    max-width: 100%;                      /* Video ocupa todo el ancho */
+  }
+}
