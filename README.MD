@@ -52,3 +52,6 @@ El diseño se ajusta automáticamente:
 ## 🚀 Objetivo del Proyecto
 
 Este proyecto busca ser un modelo de **currículum digital interactivo**, que facilite la presentación personal y profesional en un formato accesible y visualmente atractivo.  
+  
+## NETLIFY
+stellar-dango-a98351.netlify.app
